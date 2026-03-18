@@ -62,7 +62,7 @@ public class Centralita
     {
         Console.WriteLine("\n--- Resultados ---");
         Console.WriteLine("El total llamadas: " + contador);
-        Console.WriteLine("L facturación total: " + acumulado + " pesos");
+        Console.WriteLine("L facturación total: " + acumulado + " centimos");
     }
 }
 
